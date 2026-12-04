@@ -8,7 +8,7 @@ from sklearn.preprocessing import StandardScaler
 
 LABELS = ["egyptian", "gulf", "levantine", "msa"]
 
-_TASHKEEL = re.compile(r"[ؗ-ًؚ-ْٰـ]")
+_TASHKEEL = re.compile(r"[\u0617-\u061A\u064B-\u0652\u0670\u0640]")
 
 
 def normalize(text: str) -> str:
